@@ -1,3 +1,13 @@
+## 仓库目录结构
+|目录/文件|功能|
+|-|-|
+|wav|音频文件|
+|models|存放DVModel文件|
+|bin|存放打包的音源|
+|kumi.dvtb|deepvocal toolbox工程文件|
+|kumi.dvmtp|deepvocal mark tool工程文件|
+|license.md|用户协议|
+
 ## updatemodel.py
 这个脚本用来在修改过原音设定之后删除对应的DVModel文件。
 
